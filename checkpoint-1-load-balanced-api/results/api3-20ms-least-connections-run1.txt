@@ -1,0 +1,44 @@
+
+Summary:
+  Total:	4.0242 secs
+  Slowest:	0.0440 secs
+  Fastest:	0.0195 secs
+  Average:	0.0214 secs
+  Requests/sec:	2798.5663
+  
+
+Response time histogram:
+  0.020 [1]	|
+  0.022 [9496]	|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  0.024 [1445]	|■■■■■■
+  0.027 [209]	|■
+  0.029 [65]	|
+  0.032 [28]	|
+  0.034 [5]	|
+  0.037 [4]	|
+  0.039 [3]	|
+  0.042 [2]	|
+  0.044 [4]	|
+
+
+Latency distribution:
+  10%% in 0.0204 secs
+  25%% in 0.0207 secs
+  50%% in 0.0211 secs
+  75%% in 0.0216 secs
+  90%% in 0.0224 secs
+  95%% in 0.0234 secs
+  99%% in 0.0268 secs
+
+Details (average, fastest, slowest):
+  DNS+dialup:	0.0000 secs, 0.0000 secs, 0.0025 secs
+  DNS-lookup:	0.0000 secs, 0.0000 secs, 0.0019 secs
+  req write:	0.0000 secs, 0.0000 secs, 0.0025 secs
+  resp wait:	0.0213 secs, 0.0195 secs, 0.0440 secs
+  resp read:	0.0000 secs, 0.0000 secs, 0.0025 secs
+
+Status code distribution:
+  [200]	11262 responses
+
+
+
